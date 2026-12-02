@@ -60,7 +60,7 @@ source into the container, without `bin` and `obj`). Remember `MSYS_NO_PATHCONV=
   always downloads (`application/octet-stream`). CSV cells that start with `= + - @` are made harmless.
 - **Code**: little nesting, early returns, a class may hold several related business functions; Microsoft C# guidelines; comments say *why*. Match the surrounding style
 - **MatUi toolkit** (`wwwroot/ui`, from the sibling repo `../MatDesign`) has a version (`CHANGELOG.md`, `matui.manifest.json`, `scripts/matui-synced.txt`). Never edit the copied files by hand;
-  copy all files of a version. `np-icons.svg` is ours (the logo and a few icons).
+  copy all files of a version. `np-icons.svg` is ours (the logo and a few icons). The look is `airy` (`data-look` on `<html>` in every layout, MatDesign rule COLOR-12).
 
 ## Gotchas
 
