@@ -1,7 +1,7 @@
 # Design gaps: what NextProject draws itself
 
 The customer wants the app **bold** ("plakativ"), like their mock-ups (dark menu, filled chips, big numbers, cards with a picture of their state, a board with dark heads).
-MatDesign has no design for most of that, and some of it bends its rules (the look is flat on purpose there). Until MatDesign decides, NextProject draws these things
+MatDesign has no design for most of that, and some of it bends its rules (MatDesign's looks are quieter on purpose). Until MatDesign decides, NextProject draws these things
 itself in `src/NextProject/wwwroot/css/np-ui.css` (classes `np-*`) and uses MatUi only for what it does well: the shell and its menu behaviour, forms, buttons, tables,
 tabs, dialogs, pickers, toasts and the schedule. This file lists what to look at later: one entry per thing, what it is, where it is, and what MatDesign could take over.
 
@@ -9,7 +9,7 @@ tabs, dialogs, pickers, toasts and the schedule. This file lists what to look at
 
 | Rule / principle | What NextProject does instead |
 |---|---|
-| Flat look: borders instead of shadows | Soft shadows on panels, tiles and cards (`--np-shadow`), a stronger one on hover |
+| Flat look: borders instead of shadows (since MatUi 0.13 the app uses the `airy` look, which has soft shadows and no card borders itself) | Soft shadows on panels, tiles and cards (`--np-shadow`), a stronger one on hover |
 | "No icon tile next to a title" (`SHELL-09`) | A round icon in front of every panel title, a tinted square tile on project and goal cards |
 | Sentence-case labels | Upper-case small headings in table heads and menu groups |
 | Quiet, tinted status pills (`mat-pill`) | Filled chips with white (or dark) text, seven tones (`np-chip`) |
